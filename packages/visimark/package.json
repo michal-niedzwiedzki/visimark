@@ -51,11 +51,11 @@
     "decimal.js": "^10.4.3"
   },
   "devDependencies": {
-    "@types/bun": "^1.4.2",
-    "@types/node": "^24.19.2",
+    "@types/bun": "^1.5.0",
+    "@types/node": "^24.19.5",
     "remark-gfm": "^4.0.0",
     "remark-parse": "^11.0.0",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "unified": "^11.0.4"
   },
   "engines": {
